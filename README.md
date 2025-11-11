@@ -216,25 +216,6 @@ npm run preview
 
 ---
 
-## 📊 **Demo Highlights**
-
-### **For Video Pitch:**
-1. **[0-20s]** Epic intro with problem statement
-2. **[20-40s]** Solution overview - HandGuard AI
-3. **[40-1:30]** Live demo of all features
-4. **[1:30-2:00]** Impact metrics and scalability
-5. **[2:00-2:30]** Closing - "Be the Hero"
-
-### **Key Demo Points:**
-- Show AI detection working
-- Demonstrate AR germ visualization
-- Chat with Dr. Hydro AI coach
-- Display university leaderboard
-- Show analytics dashboard
-- Highlight mobile responsiveness
-
----
-
 ## 🏅 **Achievements & Badges**
 
 ### **Individual Badges:**
@@ -295,14 +276,7 @@ npm run preview
 
 ---
 
-## 📝 **License**
-MIT License - Free to use for educational purposes
-
 ---
-
-## 👥 **Team**
-**Your Team Name Here**
-For the "Be a Handwashing Hero: Digital Innovation Challenge 2025"
 
 ---
 
@@ -315,11 +289,6 @@ For the "Be a Handwashing Hero: Digital Innovation Challenge 2025"
 
 ---
 
-## 📞 **Contact**
-For questions or demo requests:
-**Email:** [Your email]
-**University:** [Your University]
-
 ---
 
 **HandGuard AI - Because the best technology is the one people actually use.**
@@ -328,14 +297,3 @@ For questions or demo requests:
 
 ---
 
-## 🎬 **Quick Start Guide**
-
-1. Open http://localhost:5173 in browser
-2. Click "Start Washing Session" or "Try AR Mode"
-3. Allow camera access
-4. Follow on-screen instructions
-5. Watch your score improve!
-6. Check leaderboard and dashboard
-7. Chat with Dr. Hydro for tips
-
-**🏆 Now go win that competition!**
